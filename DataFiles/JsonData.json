@@ -1,0 +1,26 @@
+[
+    {
+        "email" : "laura.taylor1234@example.com",
+        "password" : "test123",
+        "status" : "valid"
+
+    },
+    {
+        "email" : "taylorswift1234@example.com",
+        "password" : "tes123",
+        "status" : "invalid"
+
+    },
+    {
+        "email" : "laura.taylor1234@example.com",
+        "password" : "test321",
+        "status" : "invalid"
+
+    },
+    {
+        "email" : "",
+        "password" : "",
+        "status" : "invalid"
+
+    }
+]

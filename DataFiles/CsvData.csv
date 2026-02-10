@@ -1,0 +1,5 @@
+email,password,status
+laura.taylor1234@example.com,test123,valid
+taylorswift1234@example.com,tes123,invalid
+laura.taylor1234@example.com,test321,invalid
+,,invalid
